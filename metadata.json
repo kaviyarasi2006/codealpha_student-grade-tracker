@@ -1,0 +1,5 @@
+{
+  "name": "Student Grade Tracker",
+  "description": "A comprehensive student performance management system with automated grade calculations, distribution visualizations, and Gemini-powered pedagogical insights.",
+  "requestFramePermissions": []
+}
